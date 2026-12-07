@@ -19,7 +19,7 @@ python efek_reaksi.py
 Waktu pertama kali dijalankan, script mengunduh model deteksi tangan (beberapa MB), jadi pastikan ada internet. Setelah itu muncul jendela kamera vertikal (9:16). Klik jendela itu sekali supaya tombol keyboard berfungsi.
 
 6. Coba gesturnya
-Mundur sampai badan dan kedua tangan kelihatan, cari tempat yang terang. Tahan gestur sekitar setengah detik sampai bar hijau di bawah penuh — efeknya langsung muncul.
+Mundur sampai badan dan kedua tangan kelihatan, cari tempat yang terang. Tahan gestur sekitar setengah detik sampai bar hijau di bawah penuh - efeknya langsung muncul.
 
 Tombol	Fungsi
 R	Mulai rekam (ada hitung mundur 3-2-1). Tekan lagi untuk berhenti
