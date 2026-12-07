@@ -1,29 +1,33 @@
-# Trend-Kau-Goreskan
-python
+Cara pakai (Windows)
+1. Download script-nya
+Di halaman GitHub ini, klik tombol hijau Code → Download ZIP. Buka folder Downloads, klik kanan file ZIP-nya → Extract All → Extract.
 
+2. Install Python (cukup sekali)
+Buka Microsoft Store, cari Python 3.13, lalu klik Dapatkan / Get.
 
-Buka CMD di folder script
-Buka folder Kau Goreskan di File Explorer. Klik kolom alamat folder di bagian atas, ketik cmd, lalu tekan Enter. CMD langsung terbuka di folder itu, jadi kamu nggak perlu ketik perintah cd lagi.
+Kalau install dari python.org, wajib centang "Add python.exe to PATH" di layar pertama installer. Kalau lupa, nanti muncul error 'python' is not recognized.
 
+3. Buka CMD di folder script
+Buka folder hasil extract (yang isinya efek_reaksi.py). Klik kolom alamat di bagian atas jendela folder, ketik cmd, lalu tekan Enter. CMD langsung terbuka di folder itu.
 
-Install library (cukup sekali)
-Ketik python -m pip install -r requirements.txt lalu tekan Enter, dan tunggu beberapa menit sampai selesai. Langkah ini cukup sekali saja. Kalau mau rekam lagi lain hari, langsung ke langkah berikutnya.
+4. Install library (cukup sekali)
+Ketik perintah ini di CMD, lalu tunggu sampai selesai (beberapa menit):
+python -m pip install -r requirements.txt
 
+6. Jalankan
+python efek_reaksi.py
+Waktu pertama kali dijalankan, script mengunduh model deteksi tangan (beberapa MB), jadi pastikan ada internet. Setelah itu muncul jendela kamera vertikal (9:16). Klik jendela itu sekali supaya tombol keyboard berfungsi.
 
-Jalankan script
-Ketik python efek_reaksi.py lalu tekan Enter. Waktu pertama kali dijalankan, script mengunduh model tangan dulu, jadi pastikan ada internet. Setelah itu muncul jendela kamera berbentuk vertikal (9:16). Klik jendela itu sekali supaya tombol keyboard bisa dipakai.
+6. Coba gesturnya
+Mundur sampai badan dan kedua tangan kelihatan, cari tempat yang terang. Tahan gestur sekitar setengah detik sampai bar hijau di bawah penuh — efeknya langsung muncul.
 
+Tombol	Fungsi
+R	Mulai rekam (ada hitung mundur 3-2-1). Tekan lagi untuk berhenti
+1 2 3	Munculkan efek manual: hujan / hati / laser
+D	Tampilkan titik tangan (buat cek gestur kebaca atau nggak)
+Q / Esc	Keluar
+7. Rekam & upload
 
-Atur posisi dan tes gestur
-Mundur sampai badan dan kedua tanganmu kelihatan di kamera, dan cari tempat yang terang. Tekan D untuk menampilkan titik-titik tangan beserta labelnya (jempol bawah, love, metal). Tahan gestur sekitar setengah detik sampai bar hijau di bawah penuh, lalu efeknya muncul: 👎👎 untuk hujan, 🫶 untuk hati, 🤘🤘 untuk laser. Latihan dulu beberapa kali sebelum mulai rekam.
+Tekan R, lakukan urutan trend-nya (👎👎 → ☝️☝️ → 🫶 → 🤘🤘), lalu tekan R lagi. Videonya tersimpan di folder rekaman di dalam folder script. Tulisan dan bar di layar tidak ikut terekam.
 
-
-Rekam videonya
-Tekan R. Akan ada hitung mundur 3-2-1, lalu muncul tanda REC. Lakukan urutan trend-nya: 👎👎 → ☝️☝️ → 🫶 → 🤘🤘. Tekan R lagi untuk berhenti. Videonya tersimpan di folder 'rekaman' di dalam folder Kau Goreskan. Tulisan, bar hijau, dan titik tangan di layar tidak ikut terekam.
-
-
-Pakai tombol cadangan kalau perlu
-Kalau gestur susah terbaca, tekan 1 untuk hujan, 2 untuk hati, atau 3 untuk laser, dan efeknya langsung muncul. Tekan Q atau Esc untuk keluar. Kalau mau mengubah lama tiap efek, ganti angka DUR_RAIN, DUR_HEARTS, dan DUR_LASER di bagian atas file efek_reaksi.py.
-7
-Pasang lagu di TikTok atau CapCut
-Pindahkan video ke HP lewat Google Drive atau kabel USB. Hindari kirim lewat WhatsApp karena videonya jadi buram. Video dari webcam tidak ada suaranya, jadi di TikTok atau CapCut pilih sound 'kau goreskan luka di hati' lalu geser sampai pas dengan gerakanmu. Biar gerakanmu pas dengan ketukan, putar lagunya dari HP waktu merekam.
+Pindahkan video ke HP lewat Google Drive atau kabel (WhatsApp bikin video buram), lalu pasang lagunya di TikTok / Instagram / CapCut. Video dari webcam memang tanpa suara.
